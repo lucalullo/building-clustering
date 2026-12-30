@@ -111,6 +111,7 @@ building-clustering/
 
 ## Limitations
 
+- An intermediate step in V04 starts from `core_points[0]`. With `min_samples = 3` and `eps = 0.5`, the example has no core points and this step raises `IndexError`. The saved run uses `eps = 1.5`.
 - Small, intentionally separated groups and fixed settings do not measure robustness or scalability.
 - The Gaussian mixture retains fixed spread and weights rather than learning full covariance structures.
 - V07 uses a largest-gap cut, not the full condensed-tree and stability-based HDBSCAN algorithm.
@@ -118,6 +119,10 @@ building-clustering/
 ## Project status
 
 The seven documented methods complete the current educational collection. The supplied Kaggle notebook exports are preserved byte-for-byte; code, metadata and outputs have not been edited or rerun.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
 
 ## Author
 
